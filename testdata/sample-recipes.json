@@ -1,0 +1,109 @@
+[
+  {
+    "id": "chicken-tacos",
+    "title": "Chicken Tacos",
+    "author": "MealPlan Sample",
+    "servings": 4,
+    "cooking_time": 25,
+    "tags": ["dinner", "quick", "mexican"],
+    "ingredients": [
+      {"name": "chicken breast", "quantity": 1.5, "unit": "lb"},
+      {"name": "taco shells", "quantity": 8, "unit": "piece"},
+      {"name": "avocado", "quantity": 2, "unit": "piece"},
+      {"name": "lime", "quantity": 1, "unit": "piece"},
+      {"name": "salt", "quantity": 1, "unit": "tsp", "pantry": true},
+      {"name": "olive oil", "quantity": 1, "unit": "tbsp", "pantry": true}
+    ],
+    "instructions": [
+      "Season and grill chicken.",
+      "Warm taco shells.",
+      "Slice chicken and serve with avocado and lime."
+    ],
+    "source": "manual",
+    "created_at": "2026-02-18T00:00:00Z"
+  },
+  {
+    "id": "classic-old-fashioned",
+    "title": "Classic Old Fashioned",
+    "author": "MealPlan Sample",
+    "servings": 1,
+    "cooking_time": 5,
+    "tags": ["drink", "quick"],
+    "ingredients": [
+      {"name": "bourbon whiskey", "quantity": 2, "unit": "oz"},
+      {"name": "Angostura bitters", "quantity": 3, "unit": "dash"},
+      {"name": "orange", "quantity": 1, "unit": "piece"},
+      {"name": "sugar", "quantity": 1, "unit": "tsp"}
+    ],
+    "instructions": [
+      "Muddle sugar with bitters.",
+      "Add bourbon and ice, then stir.",
+      "Garnish with orange peel."
+    ],
+    "source": "manual",
+    "created_at": "2026-02-18T00:00:00Z"
+  },
+  {
+    "id": "veggie-omelet",
+    "title": "Veggie Omelet",
+    "author": "MealPlan Sample",
+    "servings": 2,
+    "cooking_time": 12,
+    "tags": ["breakfast", "vegetarian", "quick"],
+    "ingredients": [
+      {"name": "eggs", "quantity": 4, "unit": "piece"},
+      {"name": "spinach", "quantity": 2, "unit": "cup"},
+      {"name": "cheddar cheese", "quantity": 0.5, "unit": "cup"},
+      {"name": "butter", "quantity": 1, "unit": "tbsp", "pantry": true}
+    ],
+    "instructions": [
+      "Whisk eggs.",
+      "Cook spinach in butter.",
+      "Add eggs and cheese, fold and serve."
+    ],
+    "source": "manual",
+    "created_at": "2026-02-18T00:00:00Z"
+  },
+  {
+    "id": "greek-yogurt-parfait",
+    "title": "Greek Yogurt Parfait",
+    "author": "MealPlan Sample",
+    "servings": 2,
+    "cooking_time": 5,
+    "tags": ["breakfast", "lunch", "vegetarian"],
+    "ingredients": [
+      {"name": "greek yogurt", "quantity": 2, "unit": "cup"},
+      {"name": "granola", "quantity": 1, "unit": "cup"},
+      {"name": "banana", "quantity": 1, "unit": "piece"},
+      {"name": "honey", "quantity": 2, "unit": "tbsp"}
+    ],
+    "instructions": [
+      "Layer yogurt, granola, and banana.",
+      "Drizzle with honey."
+    ],
+    "source": "manual",
+    "created_at": "2026-02-18T00:00:00Z"
+  },
+  {
+    "id": "sheet-pan-salmon",
+    "title": "Sheet Pan Salmon",
+    "author": "MealPlan Sample",
+    "servings": 4,
+    "cooking_time": 30,
+    "tags": ["dinner", "healthy"],
+    "ingredients": [
+      {"name": "salmon fillet", "quantity": 2, "unit": "lb"},
+      {"name": "broccoli", "quantity": 1, "unit": "lb"},
+      {"name": "lemon", "quantity": 1, "unit": "piece"},
+      {"name": "olive oil", "quantity": 2, "unit": "tbsp", "pantry": true},
+      {"name": "pepper", "quantity": 1, "unit": "tsp", "pantry": true}
+    ],
+    "instructions": [
+      "Season salmon and broccoli.",
+      "Roast at 425F for 18-20 minutes.",
+      "Finish with lemon."
+    ],
+    "source": "manual",
+    "created_at": "2026-02-18T00:00:00Z"
+  }
+]
